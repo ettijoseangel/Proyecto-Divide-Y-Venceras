@@ -18,4 +18,4 @@ Dado un arreglo de números, implementa una función que utilice el enfoque Divi
 * Resuelve el problema recursivamente para encontrar el máximo en cada mitad.
 * Combina las soluciones comparando los máximos de ambas mitades.
 * Devuelve el número máximo encontrado.
-* Puedes consultar un extracto de código para comenzar con la solución, se incluye un ejmplo de lo que se espera en la siguiente url: https://gist.github.com/heladio-devf-mx/3b019c2bcdb4354d6b7b51e1e9e48f7f
+* Puedes consultar un extracto de código para comenzar con la solución, se incluye un ejemplo de lo que se espera en la siguiente url: https://gist.github.com/heladio-devf-mx/3b019c2bcdb4354d6b7b51e1e9e48f7f
